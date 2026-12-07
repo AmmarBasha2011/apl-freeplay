@@ -2,7 +2,7 @@
   "name": "freeplay",
   "package": "freeplay",
   "version": "1.0.0",
-  "title": "مكتبة freeplay — مكتبة freeplay للغة APL للغة APL",
+  "title": "مكتبة freeplay للغة APL",
   "description": "مكتبة freeplay للغة APL. كلمات عربية للغة APL تلف حزمة freeplay.",
   "entry": "freeplay_funcs.py",
   "license": "PSF-2.0",
