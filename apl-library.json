@@ -1,20 +1,20 @@
 {
-  "name": "freeplay",
-  "package": "freeplay",
-  "version": "1.0.0",
-  "title": "مكتبة freeplay للغة APL",
-  "description": "مكتبة freeplay للغة APL. كلمات عربية للغة APL تلف حزمة freeplay.",
-  "entry": "freeplay_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "freeplay"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "freeplay"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-freeplay"
+ "name": "freeplay",
+ "package": "freeplay",
+ "version": "1.0.0",
+ "title": "مكتبة freeplay للغة APL",
+ "description": "إدارة التوجيهات عبر منصة Freeplay بأسماء عربية: إرسال الطلبات وتعديلها وحذفها.",
+ "entry": "freeplay_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "freeplay"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "freeplay"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-freeplay"
 }
